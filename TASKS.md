@@ -1,0 +1,10 @@
+# TASKS.md — task board and file locks
+
+Rules are in `AGENTS.md`. Claim a row (status `doing`) before touching any file.
+Files listed on a `doing` or `review` row are locked for everyone else.
+
+Status: `todo` → `doing` → `review` (PR open) → `done`
+
+| ID | Task | Status | Agent | Branch | Files / folders (locked) | Notes |
+|----|------|--------|-------|--------|--------------------------|-------|
+| T001 | Set up shared multi-agent template | done | claude | main (bootstrap) | AGENTS.md, TASKS.md, CLAUDE.md, GEMINI.md, .gitignore, README.md, .github/, templates/ | copied from 1312414-Data-Scince |

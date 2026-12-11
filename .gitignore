@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: raw datasets never committed (see AGENTS.md)
+data/raw/
+*.parquet
+*.zip
+
+# Secrets
+.env
+.env.*
+*.key
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Agent local state
+.claude/settings.local.json
+
+
+
+# CV: model weights and large media (see AGENTS.md)
+models/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.weights
+*.ckpt
+*.mp4
+*.avi
+runs/
