@@ -8,3 +8,4 @@ Status: `todo` → `doing` → `review` (PR open) → `done`
 | ID | Task | Status | Agent | Branch | Files / folders (locked) | Notes |
 |----|------|--------|-------|--------|--------------------------|-------|
 | T001 | Set up shared multi-agent template | done | claude | main (bootstrap) | AGENTS.md, TASKS.md, CLAUDE.md, GEMINI.md, .gitignore, README.md, .github/, templates/ | copied from 1312414-Data-Scince |
+| T002 | Week 01 lecture summary (Image, Pixel and Color) | done | claude | main (owner-approved direct push) | notes/Week-01/Week01_Summary.md | source docs/Week-01/week01.pptx.pdf |

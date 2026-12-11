@@ -38,3 +38,11 @@ models/
 *.mp4
 *.avi
 runs/
+
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
