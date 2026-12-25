@@ -34,7 +34,7 @@
 | mirror (ไม่ซ้ำขอบ) | 3 2 | `BORDER_REFLECT_101` (ค่าเริ่มต้น) | `reflect` | `mirror` |
 | reflect (ซ้ำขอบ) | 2 1 | `BORDER_REFLECT` | `symmetric` | `reflect` |
 
-(ช่อง zero/clamp ของ `constant` เป็นชื่อฟังก์ชันมาตรฐาน (เพิ่มเติม))
+(ชื่อใน NumPy และ SciPy ของแถว zero ไม่อยู่ในสไลด์ (เพิ่มเติม))
 
 - box ขนาด 3 ที่ค่าแรก: zero → 1.0 · clamp → 1.33 · zero ทำให้ขอบภาพมืด
 - เลือกโหมด: เบลอภาพถ่าย → REFLECT_101 · อนุพันธ์ → REPLICATE/REFLECT_101 · นอกภาพดำจริง → CONSTANT · ลายคาบ/FFT → WRAP · วัดค่าใกล้ขอบ → ตัดขอบทิ้ง
