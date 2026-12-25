@@ -9,4 +9,4 @@ Status: `todo` → `doing` → `review` (PR open) → `done`
 |----|------|--------|-------|--------|--------------------------|-------|
 | T001 | Set up shared multi-agent template | done | claude | main (bootstrap) | AGENTS.md, TASKS.md, CLAUDE.md, GEMINI.md, .gitignore, README.md, .github/, templates/ | copied from 1312414-Data-Scince |
 | T002 | Week 01 lecture summary (Image, Pixel and Color) | done | claude | main (owner-approved direct push) | notes/Week-01/Week01_Summary.md | source docs/Week-01/week01.pptx.pdf |
-| T003 | Week 02 lecture summary (Point Operations and Histogram Processing) | review | claude | agent/claude/week02-summary | notes/Week-02/, docs/Week-02/, lab/Week-02/ | source docs/Week-02/week02.pptx.pdf + lab02 notebook |
+| T003 | Week 02 lecture summary (Point Operations and Histogram Processing) | done | claude | agent/claude/week02-summary | notes/Week-02/, docs/Week-02/, lab/Week-02/ | source docs/Week-02/week02.pptx.pdf + lab02 notebook |
